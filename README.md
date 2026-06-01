@@ -1,13 +1,13 @@
-#Runner Game
+Runner Game
 
-##This runner game built with Pygame is an endless game similar to the Offline Dinosaur Game. 
+This runner game built with Pygame is an endless game similar to the Offline Dinosaur Game. 
 
-##Technologies
+Technologies
 
 -Python
 -Pygame
 
-##Installation
+Installation
 
 1. Clone the repository:
     git clone https://github.com/shunmachida1/Runner-Game.git
@@ -19,10 +19,10 @@
     python main.py
 
 
-##What I learned
+What I learned
 
 This project was a walkthrough of a tutorial I followed to learn Pygame.
 
-##License
+License
 
 This project is open source and available under the MIT license
