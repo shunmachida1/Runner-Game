@@ -1,3 +1,5 @@
+embarassing game I made in 8th grade lol
+
 Runner Game
 
 This runner game built with Pygame is an endless game similar to the Offline Dinosaur Game. 
@@ -17,11 +19,6 @@ Installation
 
 3. Run the Game:
     python main.py
-
-
-What I learned
-
-This project was a walkthrough of a tutorial I followed to learn Pygame.
 
 License
 
